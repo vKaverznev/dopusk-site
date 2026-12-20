@@ -379,7 +379,7 @@
 
   /* ── Заявка ─────────────────────────────── */
   const form = $('#frm'), alt = $('#alt');
-  const TO = 'aidopusk@gmail.com', SUBJ = 'Допуск: заявка на пилот';
+  const TO = 'info@dopusk.space', SUBJ = 'Допуск: заявка на пилот';
   const val = (id) => ($('#' + id).value || '').trim();
   const body = () => [
     'Компания: ' + val('f-co'),
