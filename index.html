@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Допуск — Эталон</title>
+<meta name="claude:search" content="Сайт компании «Допуск», вариант «Эталон»: локальный инженерный ИИ для технической и закупочной документации. Страница оформлена как белый лист чертежа общего вида по ЕСКД на серой подложке: рамка с зонами, огромное слово ДОПУСК с проставленным размером, живая контрольная карта допуска, циферблат индикатора, разрез периметра, спецификация и основная надпись. Посетитель читает о принципе работы, узлах системы, внедрении и оставляет заявку на пилот.">
+<meta name="description" content="Локальный инженерный ИИ для тендерного отдела, инженеров и снабжения. Скачивает закупки, раскладывает документы, подбирает оборудование, составляет листы разночтений и проверяет сертификаты. Каждое значение — с цитатой и номером страницы. Работает на сервере в вашем офисе.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Допуск — инженерный интеллект для технической и закупочной документации">
+<meta property="og:description" content="Каждое значение — с цитатой и номером страницы. Работает на сервере в вашем офисе и не зависит от зарубежных сервисов.">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#E4E3DD">
+<script>(function(){try{var t=localStorage.getItem('dopusk-theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);if(t==='dark')document.querySelector('meta[name=theme-color]').content='#08090A'}catch(e){}})()</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' fill='%23fff' stroke='%23111' stroke-width='2'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='700' font-style='italic' font-size='20' fill='%23111'%3EД%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/pt-sans-narrow-700-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<div class="paper">
+<div class="sheet">
+
+<div class="zones" aria-hidden="true"><span>8</span><span>7</span><span>6</span><span>5</span><span>4</span><span>3</span><span>2</span><span>1</span></div>
+
+<header class="hdr" id="hdr">
+  <a class="logo" href="#top" aria-label="Допуск — в начало">
+    <span>Ø50</span><span>H7/g6</span><span>ДОПУСК</span>
+  </a>
+  <nav class="nav gost" aria-label="Разделы">
+    <a href="#princip">Принцип</a>
+    <a href="#uzly">Узлы</a>
+    <a href="#perimetr">Периметр</a>
+    <a href="#ekspertiza">Экспертиза</a>
+    <a href="#vnedrenie">Внедрение</a>
+  </nav>
+  <div class="hdr-r">
+    <button class="thm" id="thm" type="button" aria-pressed="false" aria-label="Ночной режим">
+      <svg viewBox="0 0 26 26" aria-hidden="true"><line class="ax" x1="-3" y1="13" x2="29" y2="13"/><path class="half" d="M13 3a10 10 0 0 0 0 20z"/><circle class="ring" cx="13" cy="13" r="10"/></svg>
+      <span class="thm-l" id="thm-l">Ночь</span>
+    </button>
+    <a class="btn sm" href="#pilot">Обсудить пилот</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ЛИСТ 1 · ОБЩИЙ ВИД -->
+<section class="s hero" id="top" data-sheet="1" data-name="Общий вид" aria-labelledby="h1">
+  <div class="hero-head">
+    <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">1</span></div>
+  </div>
+
+  <h1 id="h1" class="h1">
+    <span class="dim" id="dim" aria-hidden="true">
+      <i class="ext l"></i><i class="ext r"></i><i class="dl"></i>
+      <b class="dv"><span id="dimv">338,6</span><span class="dev"><span>+0,025</span><span>0</span></span></b>
+    </span>
+    <span class="word" id="word">ДОПУСК</span>
+    <span class="vh"> — инженерный интеллект для технической и закупочной документации</span>
+  </h1>
+
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="sub gost" aria-hidden="true">Инженерный интеллект для технической и закупочной документации</p>
+      <p class="lede">Круглосуточно читает закупки, техзадания, опросные листы и сертификаты. Каждое значение подтверждает цитатой и номером страницы. Работает на сервере в вашем офисе.</p>
+      <div class="btns">
+        <a class="btn" href="#pilot">Обсудить пилот</a>
+        <a class="btn o" href="#princip">Как это работает</a>
+      </div>
+    </div>
+
+    <figure class="hero-fig">
+      <svg id="chart" viewBox="0 0 720 340" role="img" aria-label="Поля допусков посадки Ø50 H7/g6 и контрольная карта: поступающие замеры вала g6, большинство в допуске, отдельные вне допуска">
+        <defs>
+          <pattern id="hH" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#111" stroke-width=".8"/></pattern>
+          <pattern id="hG" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#111" stroke-width=".8"/></pattern>
+          <marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 2L10 5L0 8Z" fill="#111"/></marker>
+        </defs>
+        <g class="draw">
+          <line x1="64" y1="36" x2="64" y2="300" stroke="#111" stroke-width="1"/>
+          <line x1="64" y1="160" x2="704" y2="160" stroke="#111" stroke-width="1.8"/>
+        </g>
+        <g id="ticks"></g>
+        <text x="56" y="64" text-anchor="end" class="t-mono">+25</text>
+        <text x="56" y="164" text-anchor="end" class="t-mono">0</text>
+        <text x="56" y="264" text-anchor="end" class="t-mono">−25</text>
+        <text x="70" y="30" class="t-g">мкм</text>
+        <text x="704" y="150" text-anchor="end" class="t-g t-b">Ø50</text>
+
+        <rect class="draw" x="96" y="60" width="84" height="100" fill="url(#hH)" stroke="#111" stroke-width="1.8"/>
+        <text x="138" y="50" text-anchor="middle" class="t-g t-b t-l">H7</text>
+        <rect class="draw" x="206" y="196" width="84" height="64" fill="url(#hG)" stroke="#111" stroke-width="1.8"/>
+        <text x="248" y="286" text-anchor="middle" class="t-g t-b t-l">g6</text>
+
+        <line x1="290" y1="196" x2="640" y2="196" stroke="#111" stroke-width=".7" stroke-dasharray="5 4"/>
+        <line x1="290" y1="260" x2="640" y2="260" stroke="#111" stroke-width=".7" stroke-dasharray="5 4"/>
+        <rect x="320" y="196" width="312" height="64" class="band"/>
+        <text x="648" y="200" class="t-mono">es −0,009</text>
+        <text x="648" y="264" class="t-mono">ei −0,025</text>
+        <line x1="320" y1="40" x2="320" y2="300" stroke="#111" stroke-width=".6" stroke-dasharray="10 3 2 3"/>
+        <text x="328" y="52" class="t-g">контрольная карта · вал g6</text>
+        <g id="series"></g>
+      </svg>
+      <figcaption class="hero-cap">
+        <span class="gost">Посадка Ø50 H7/g6 по ГОСТ 25347 · замеры поступают в реальном времени</span>
+        <span class="mono count"><span>проверено <b id="cN">0</b></span><span>в допуске <b id="cOk">0</b></span><span class="bad">вне допуска <b id="cBad">0</b></span></span>
+        <small>Демонстрация, значения условные.</small>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ЛИСТ 2 · МАНИФЕСТ -->
+<section class="s mani" id="manifest" data-sheet="2" data-name="Назначение" aria-label="Назначение">
+  <p class="mani-t gost">Промышленность держится на документах. «Допуск» читает их так, как читает инженер, — и&nbsp;показывает, где это написано.</p>
+  <div class="mani-cite">
+    <div class="pos lg"><span class="lead" aria-hidden="true"></span><span class="num">ТЗ, с. 7, п. 4.2.1</span></div>
+  </div>
+  <div class="apply">
+    <div class="apply-h gost">Применяемость</div>
+    <div class="apply-c gost">Тендерный отдел</div>
+    <div class="apply-c gost">Инженеры и конструкторы</div>
+    <div class="apply-c gost">Снабжение</div>
+    <div class="apply-c gost">Входной контроль</div>
+  </div>
+</section>
+
+<!-- ЛИСТ 3 · ПРИНЦИП -->
+<section class="s princip" id="princip" data-sheet="3" data-name="Принцип" aria-labelledby="h-princip">
+  <header class="sh">
+    <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">2</span></div>
+    <h2 id="h-princip" class="h2 gost">Нет цитаты — нет значения.</h2>
+    <p class="sh-p">В основе каждого сценария одна операция: сверить документ с требованиями и показать, где это написано.</p>
+  </header>
+
+  <div class="pr-grid">
+    <ol class="steps" id="steps">
+      <li class="step" data-step="1">
+        <span class="st-n gost">Найти</span>
+        <p>Система находит в комплекте нужный документ и нужный пункт: извещение, техническое задание, опросный лист, проект договора.</p>
+      </li>
+      <li class="step" data-step="2">
+        <span class="st-n gost">Извлечь</span>
+        <p>Значение вынимается вместе с единицами и контекстом: «PN 16 МПа», а не «16».</p>
+      </li>
+      <li class="step" data-step="3">
+        <span class="st-n gost">Сверить</span>
+        <p>Требование сопоставляется с предложением, паспортом или сертификатом. Расхождение получает статус: не соответствует, согласовать, нет данных.</p>
+      </li>
+      <li class="step" data-step="4">
+        <span class="st-n gost">Доказать</span>
+        <p>У значения есть дословная цитата и номер страницы. Нет цитаты — значение не принимается и уходит на ручную проверку. «Не найдено» никогда не превращается в ноль.</p>
+      </li>
+    </ol>
+
+    <div class="pr-fig">
+      <div class="doc" id="doc">
+        <div class="doc-page">
+          <div class="doc-h gost"><span>Техническое задание · Поставка задвижек клиновых</span><span>Лист 7</span></div>
+          <div class="doc-b" id="docblock">
+            <p class="dt gost">4.2 Требования к конструкции</p>
+            <p>4.2.1 Номинальное давление — <mark id="mk">PN 16 МПа</mark>.</p>
+            <p>4.2.2 Номинальный диаметр — DN 150.</p>
+            <p>4.2.3 Температура рабочей среды — до 300 °C.</p>
+            <p>4.2.4 Материал корпуса — сталь 08Х18Н10Т.</p>
+          </div>
+          <p class="dt gost">4.3 Требования к приводу</p>
+          <p>4.3.1 Электропривод, степень защиты не ниже IP65.</p>
+          <p>4.3.2 Ручной дублёр обязателен.</p>
+          <div class="ghost" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <svg class="doc-lead" id="lead" aria-hidden="true"><path id="leadp" d="M0 0"/><circle id="leadc" cx="0" cy="0" r="4"/></svg>
+        <div class="doc-card" id="card">
+          <div class="dc-h gost">Лист разночтений · строка 1</div>
+          <div class="dc-r r2"><span>Требование</span><b>PN 16 МПа</b></div>
+          <div class="dc-r r3"><span>Предложено</span><b>PN 10 МПа</b></div>
+          <div class="dc-r r3"><span>Статус</span><b class="bad">Не соответствует</b></div>
+          <div class="dc-r r4"><span>Источник</span><b class="mono">ТЗ, с. 7, п. 4.2.1 · ТКП, с. 3</b></div>
+          <div class="dc-q r4">«4.2.1 Номинальное давление — PN 16 МПа.»</div>
+        </div>
+      </div>
+      <p class="fig-note">Пример. Данные условные.</p>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ЛИСТ 4 · СУТКИ -->
+<section class="s day" id="sutki" data-sheet="4" data-name="Режим работы" aria-labelledby="h-day">
+  <div class="day-grid">
+    <div class="day-copy">
+      <header class="sh">
+        <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">3</span></div>
+        <h2 id="h-day" class="h2 gost">Сотрудник, который не уходит домой.</h2>
+      </header>
+      <p class="p">Сам заходит на площадки, скачивает и распаковывает архивы, раскладывает документы по типам, вытаскивает требования, подбирает оборудование из ваших каталогов, составляет листы разночтений и проверяет сертификаты.</p>
+      <p class="p">Утром специалисты получают не папку файлов, а таблицу со ссылками на страницы.</p>
+      <ol class="log" id="log">
+        <li data-t="130"><b class="mono">02:10</b><span>Скачано 14 закупок по профилю</span></li>
+        <li data-t="160"><b class="mono">02:40</b><span>Распакованы вложенные архивы</span></li>
+        <li data-t="185"><b class="mono">03:05</b><span>Документы разложены: извещение, ТЗ, договор</span></li>
+        <li data-t="270"><b class="mono">04:30</b><span>Требования внесены в таблицу по вашим графам</span></li>
+        <li data-t="360"><b class="mono">06:00</b><span>Подобраны позиции по опросному листу</span></li>
+        <li data-t="465"><b class="mono">07:45</b><span>Готов лист разночтений со ссылками на страницы</span></li>
+        <li data-t="554" class="hot"><b class="mono">09:14</b><span>Уведомление: новая закупка по вашему профилю</span></li>
+      </ol>
+      <p class="fig-note">Пример журнала за ночь. Данные условные.</p>
+    </div>
+    <figure class="dial-fig">
+      <svg id="dial" viewBox="0 0 520 520" role="img" aria-label="Циферблат индикатора на 24 часа: стрелка показывает текущее время, отметки — события ночного журнала">
+        <circle cx="260" cy="260" r="248" fill="none" stroke="#111" stroke-width="2.4"/>
+        <circle cx="260" cy="260" r="236" fill="none" stroke="#111" stroke-width=".8"/>
+        <g id="dticks"></g>
+        <g id="dlabels"></g>
+        <g id="devents"></g>
+        <text x="260" y="168" text-anchor="middle" class="t-g t-b" style="font-size:22px;letter-spacing:.12em">ДОПУСК</text>
+        <text x="260" y="192" text-anchor="middle" class="t-g">цена деления 15 мин</text>
+        <circle cx="260" cy="330" r="40" fill="none" stroke="#111" stroke-width=".8"/>
+        <g id="sub"></g>
+        <text x="260" y="406" text-anchor="middle" class="t-g">без выходных</text>
+        <g id="needle">
+          <line x1="260" y1="292" x2="260" y2="44" stroke="#9F1D1D" stroke-width="2.2"/>
+          <circle cx="260" cy="260" r="12" fill="#111"/>
+          <circle cx="260" cy="260" r="4" fill="#fff"/>
+        </g>
+      </svg>
+      <figcaption class="gost fig-cap"><span>Индикатор суток</span><span id="now" class="mono">—</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ЛИСТ 5 · УЗЛЫ -->
+<section class="s uzly" id="uzly" data-sheet="5" data-name="Узлы" aria-labelledby="h-uzly">
+  <header class="sh">
+    <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">4</span></div>
+    <h2 id="h-uzly" class="h2 gost">Четыре узла. Одна операция.</h2>
+    <p class="sh-p">Узлы подключаются под задачи вашей компании. Данные в примерах условные.</p>
+  </header>
+
+  <div class="uz">
+    <div class="uz-tabs" role="tablist" aria-label="Узлы системы">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true"><span class="rn gost">I</span><span class="tn gost">Тендерный аналитик</span></button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="rn gost">II</span><span class="tn gost">Подбор по опросному листу</span></button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span class="rn gost">III</span><span class="tn gost">Лист разночтений</span></button>
+      <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><span class="rn gost">IV</span><span class="tn gost">Материалы и сертификаты</span></button>
+    </div>
+
+    <div class="uz-panels">
+      <article role="tabpanel" id="p1" aria-labelledby="t1" class="pn">
+        <h3 class="h3 gost">Сбор закупок, статистика и уведомления</h3>
+        <div class="flow gost"><span>Площадки</span><span>Скачивание архивов</span><span>Распаковка вложенных</span><span>Сортировка: извещение, ТЗ, договор</span><span>Таблица и статистика</span><span class="fin">Уведомление</span></div>
+        <div class="two">
+          <p class="p">Система изучает площадки, в том числе со своими правилами доступа, скачивает документацию, раскладывает файлы по типам и заполняет таблицу по графам, которые выбрали вы. Раз в неделю — сводка: сколько закупок, у каких заказчиков, какие условия встречаются чаще. Если площадка просит капчу или вход, система не обходит защиту, а пишет сотруднику.</p>
+          <div class="note">
+            <div class="mono note-t">Уведомление · 09:14</div>
+            <div class="note-h">Новая закупка по вашему профилю: поставка запорной арматуры</div>
+            <div>НМЦ: по карточке площадки · окончание подачи через 12 дней</div>
+            <div class="tags"><span class="tg bad">Аванс отсутствует</span><span class="tg warn">Класс безопасности 3</span><span class="tg na">Срок поставки: не найден</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article role="tabpanel" id="p2" aria-labelledby="t2" class="pn" hidden>
+        <h3 class="h3 gost">Подбор оборудования по опросному листу</h3>
+        <div class="flow gost"><span>Опросный лист: PDF, скан, Excel</span><span>Параметры</span><span>Ваш каталог: бумажный или в системе</span><span class="fin">Позиции и черновик ТКП</span></div>
+        <p class="p">Бумажные каталоги сканируются один раз, электронные подключаются как есть. Система вынимает параметры из опросного листа, ищет подходящие исполнения и показывает, на какой странице каталога это написано. Решение остаётся за инженером, но ему не нужно листать каталоги.</p>
+        <div class="tw"><table class="tbl">
+          <thead><tr><th scope="col">Параметр ОЛ</th><th scope="col">Требуется</th><th scope="col">Подобрано</th><th scope="col">Источник</th></tr></thead>
+          <tbody>
+            <tr><td>Тип</td><td>Задвижка клиновая</td><td>Серия из вашего каталога</td><td class="mono">Каталог, с. 42</td></tr>
+            <tr><td>DN / PN</td><td>DN 150, PN 16 МПа</td><td>DN 150, PN 16 МПа</td><td class="mono">Каталог, с. 44</td></tr>
+            <tr><td>Температура среды</td><td>до 300 °C</td><td>до 350 °C</td><td class="mono">Каталог, с. 44</td></tr>
+            <tr><td>Материал корпуса</td><td>12Х18Н10Т</td><td>12Х18Н10Т</td><td class="mono">Каталог, с. 45</td></tr>
+            <tr><td>Привод</td><td>Электрический, IP65</td><td>Электропривод, IP67</td><td class="mono">Каталог, с. 51</td></tr>
+          </tbody>
+        </table></div>
+      </article>
+
+      <article role="tabpanel" id="p3" aria-labelledby="t3" class="pn" hidden>
+        <h3 class="h3 gost">Лист разночтений: требования против предложения</h3>
+        <p class="p">Каждый пункт ТЗ, опросного листа и проекта договора сопоставляется с вашим предложением или паспортом оборудования. На выходе — готовый лист разночтений со ссылками на пункты и страницы обоих документов.</p>
+        <div class="tw"><table class="tbl">
+          <thead><tr><th scope="col">П. ТЗ</th><th scope="col">Требование</th><th scope="col">Предложено</th><th scope="col">Статус</th><th scope="col">Источник</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">4.2.1</td><td>PN 16 МПа</td><td>PN 10 МПа</td><td class="bad">Не соответствует</td><td class="mono">ТКП, с. 3</td></tr>
+            <tr><td class="mono">4.2.4</td><td>Материал корпуса 08Х18Н10Т</td><td>12Х18Н10Т</td><td class="warn">Согласовать</td><td class="mono">ТКП, с. 4</td></tr>
+            <tr><td class="mono">4.3.2</td><td>Привод, степень защиты IP65</td><td>IP67</td><td class="ok">Соответствует</td><td class="mono">Паспорт, с. 12</td></tr>
+            <tr><td class="mono">5.1</td><td>Класс безопасности 3 по НП-001-15</td><td>Не указан</td><td class="na">Нет данных</td><td class="mono">—</td></tr>
+            <tr><td class="mono">Дог. 8.1</td><td>Гарантия 36 месяцев</td><td>24 месяца</td><td class="bad">Не соответствует</td><td class="mono">ТКП, с. 6</td></tr>
+          </tbody>
+        </table></div>
+      </article>
+
+      <article role="tabpanel" id="p4" aria-labelledby="t4" class="pn" hidden>
+        <h3 class="h3 gost">Проверка материалов и сертификатов</h3>
+        <p class="p">Аналоги марок по ГОСТ, ASTM и EN, механические свойства и химсостав из сертификата сверяются с вашими допусками и требованиями ТУ. Отклонения выносятся в отдельный список с запросом поставщику.</p>
+        <div class="chips gost"><span>Марка: 12Х18Н10Т</span><span>Аналоги: AISI 321 · 1.4541</span><span>Документ: сертификат 3.1</span></div>
+        <div class="two">
+          <div class="tw"><table class="tbl">
+            <thead><tr><th scope="col">Элемент, %</th><th scope="col">Допуск</th><th scope="col">Сертификат</th><th scope="col">Итог</th></tr></thead>
+            <tbody>
+              <tr><td>C</td><td class="mono">≤ 0,12</td><td class="mono">0,08</td><td class="ok">в допуске</td></tr>
+              <tr><td>Si</td><td class="mono">≤ 0,8</td><td class="mono">0,92</td><td class="bad">превышение</td></tr>
+              <tr><td>Mn</td><td class="mono">≤ 2,0</td><td class="mono">1,40</td><td class="ok">в допуске</td></tr>
+              <tr><td>Cr</td><td class="mono">17,0–19,0</td><td class="mono">17,6</td><td class="ok">в допуске</td></tr>
+              <tr><td>Ni</td><td class="mono">9,0–11,0</td><td class="mono">9,8</td><td class="ok">в допуске</td></tr>
+              <tr><td>Ti</td><td class="mono">5·C – 0,8</td><td class="mono">0,52</td><td class="ok">в допуске</td></tr>
+            </tbody>
+          </table></div>
+          <div class="col">
+            <div class="tw"><table class="tbl">
+              <thead><tr><th scope="col">Свойство</th><th scope="col">Допуск</th><th scope="col">Сертификат</th><th scope="col">Итог</th></tr></thead>
+              <tbody>
+                <tr><td>σв, МПа</td><td class="mono">≥ 510</td><td class="mono">585</td><td class="ok">в допуске</td></tr>
+                <tr><td>σ0,2, МПа</td><td class="mono">≥ 196</td><td class="mono">260</td><td class="ok">в допуске</td></tr>
+                <tr><td>δ5, %</td><td class="mono">≥ 40</td><td class="mono">38</td><td class="bad">ниже нормы</td></tr>
+              </tbody>
+            </table></div>
+            <div class="verdict"><b>Вывод:</b> 2 отклонения (Si, δ5). Подготовлен запрос поставщику.</div>
+            <p class="fig-note">Допуски условные. При внедрении берутся из ваших ТУ, стандартов и требований заказчика.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ЛИСТ 6 · ПЕРИМЕТР -->
+<section class="s perim" id="perimetr" data-sheet="6" data-name="Периметр" aria-labelledby="h-perim">
+  <header class="sh">
+    <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">5</span></div>
+    <h2 id="h-perim" class="h2 gost">Независим по устройству, а&nbsp;не&nbsp;по&nbsp;обещанию.</h2>
+    <p class="sh-p">Облачный ИИ может уйти из региона, сменить условия или отозвать ключ. «Допуск» установлен физически у вас: отключить извне нечего.</p>
+  </header>
+
+  <div class="pe-grid">
+    <figure class="pe-fig">
+      <svg id="sec" viewBox="0 0 760 470" role="img" aria-label="Разрез А–А: периметр компании. Внутри сервер с локальными моделями, документы и специалисты. Снаружи площадки закупок — единственный путь внутрь; зарубежные ИИ-сервисы — связи нет">
+        <defs>
+          <pattern id="wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/></pattern>
+          <marker id="ar2" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 2L10 5L0 8Z" fill="#111"/></marker>
+        </defs>
+        <text x="470" y="24" text-anchor="middle" class="t-g t-b" style="font-size:22px">А–А</text>
+        <line x1="440" y1="30" x2="500" y2="30" stroke="#111" stroke-width=".8"/>
+        <!-- стена периметра -->
+        <path class="wallp" fill="url(#wall)" stroke="#111" stroke-width="2" fill-rule="evenodd"
+          d="M220 46 H744 V454 H220 V176 H244 V430 H720 V70 H244 V136 H220 Z"/>
+        <text x="736" y="64" text-anchor="end" class="t-g">периметр компании</text>
+
+        <!-- снаружи -->
+        <g class="draw">
+          <rect x="16" y="120" width="150" height="72" fill="#fff" stroke="#111" stroke-width="1.6"/>
+        </g>
+        <text x="91" y="150" text-anchor="middle" class="t-g t-l">Площадки</text>
+        <text x="91" y="172" text-anchor="middle" class="t-mono">закупки, архивы</text>
+        <line class="draw" x1="166" y1="156" x2="300" y2="156" stroke="#111" stroke-width="1.4" marker-end="url(#ar2)"/>
+        <text x="91" y="214" text-anchor="middle" class="t-g">единственный путь внутрь</text>
+
+        <rect x="16" y="300" width="150" height="72" fill="#fff" stroke="#777" stroke-width="1" stroke-dasharray="6 4"/>
+        <text x="91" y="330" text-anchor="middle" class="t-g t-dim">Зарубежные</text>
+        <text x="91" y="352" text-anchor="middle" class="t-g t-dim">ИИ-сервисы</text>
+        <line x1="166" y1="336" x2="218" y2="336" stroke="#777" stroke-width="1" stroke-dasharray="4 3"/>
+        <path d="M184 322 L204 350 M204 322 L184 350" stroke="#9F1D1D" stroke-width="2.6" fill="none"/>
+        <text x="91" y="398" text-anchor="middle" class="t-mono t-red">связи нет</text>
+
+        <!-- внутри -->
+        <g class="draw">
+          <rect x="302" y="120" width="176" height="72" fill="#fff" stroke="#111" stroke-width="1.4"/>
+          <rect x="302" y="250" width="176" height="72" fill="#fff" stroke="#111" stroke-width="1.4"/>
+          <rect x="530" y="180" width="164" height="90" fill="#fff" stroke="#111" stroke-width="2.6"/>
+          <rect x="302" y="360" width="176" height="56" fill="#fff" stroke="#111" stroke-width="1.4"/>
+          <rect x="530" y="360" width="164" height="56" fill="#fff" stroke="#111" stroke-width="1.4"/>
+          <line x1="478" y1="156" x2="528" y2="204" stroke="#111" stroke-width="1" marker-end="url(#ar2)"/>
+          <line x1="478" y1="286" x2="528" y2="250" stroke="#111" stroke-width="1" marker-end="url(#ar2)"/>
+          <line x1="612" y1="270" x2="612" y2="358" stroke="#111" stroke-width="1" marker-end="url(#ar2)"/>
+          <line x1="530" y1="388" x2="480" y2="388" stroke="#111" stroke-width="1" marker-end="url(#ar2)"/>
+        </g>
+        <text x="390" y="150" text-anchor="middle" class="t-g">Входящие документы</text>
+        <text x="390" y="172" text-anchor="middle" class="t-mono">закупки, ОЛ, ТКП</text>
+        <text x="390" y="280" text-anchor="middle" class="t-g">Ваши требования</text>
+        <text x="390" y="302" text-anchor="middle" class="t-mono">каталоги, ТУ, допуски</text>
+        <text x="612" y="216" text-anchor="middle" class="t-g t-b t-l">Сервер в офисе</text>
+        <text x="612" y="242" text-anchor="middle" class="t-mono">локальные модели</text>
+        <text x="390" y="393" text-anchor="middle" class="t-g">Ваши специалисты</text>
+        <text x="612" y="385" text-anchor="middle" class="t-g">Сверка, таблицы</text>
+        <text x="612" y="404" text-anchor="middle" class="t-mono">цитата + страница</text>
+      </svg>
+      <figcaption class="gost fig-cap"><span>Разрез А–А · периметр компании</span><span>М 1:1</span></figcaption>
+    </figure>
+
+    <div class="pe-side">
+      <dl class="figs">
+        <div><dt class="mono big" data-count="0">0</dt><dd>обращений к зарубежным ИИ-сервисам</dd></div>
+        <div><dt class="mono big" data-count="1">1</dt><dd>путь наружу — скачивание закупок с площадок</dd></div>
+        <div><dt class="mono big">24/7</dt><dd>без интернета продолжает работать с внутренними документами</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="tt">
+    <div class="tt-h gost">Технические требования</div>
+    <ol class="tt-l">
+      <li><b>Модели установлены физически у вас.</b> Языковые модели с открытыми весами работают на сервере в вашем офисе. Им не нужен внешний API, подписка или доступ в интернет.</li>
+      <li><b>Отключить извне нечего.</b> Нет облачного ключа, который можно отозвать, и нет зарубежного поставщика, который может прекратить обслуживание.</li>
+      <li><b>Документы не покидают периметр.</b> Тендерная документация, ваши каталоги, цены и ТКП обрабатываются только внутри компании.</li>
+      <li><b>Каждое значение можно проверить.</b> У каждой цифры в таблице есть дословная цитата и номер страницы документа.</li>
+      <li><b>Обновления — только с вашего разрешения.</b> Поддержка и обновления идут по договору. Модель заменяется настройкой, без переделки системы.</li>
+    </ol>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ЛИСТ 7 · ЭКСПЕРТИЗА -->
+<section class="s eks" id="ekspertiza" data-sheet="7" data-name="Экспертиза" aria-labelledby="h-eks">
+  <div class="eks-grid">
+    <header class="sh">
+      <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">6</span></div>
+      <h2 id="h-eks" class="h2 gost">Систему настраивает инженер, а&nbsp;не&nbsp;программист.</h2>
+    </header>
+    <p class="p eks-p">Проект основан инженером-энергетиком с опытом в энергетическом машиностроении и в разборе закупок атомной отрасли вручную. Поэтому проверки, графы и флаги «Допуска» сформулированы на языке конструкторов, снабженцев и тендерного отдела, а не на языке ИТ.</p>
+  </div>
+
+  <div class="tw">
+    <table class="tbl spec">
+      <caption class="gost">Спецификация · области экспертизы</caption>
+      <thead><tr><th scope="col" class="c-f">Формат</th><th scope="col" class="c-z">Зона</th><th scope="col" class="c-p">Поз.</th><th scope="col">Обозначение</th><th scope="col">Наименование</th><th scope="col" class="c-k">Кол.</th><th scope="col">Примечание</th></tr></thead>
+      <tbody>
+        <tr class="grp"><td colspan="7" class="gost">Области</td></tr>
+        <tr><td class="c-f mono">А4</td><td class="c-z"></td><td class="c-p mono">1</td><td class="mono">ДП 01.000</td><td><b>Промышленное оборудование</b></td><td class="c-k mono">1</td><td>Арматура, насосы, теплообменники, электротехника, КИП, турбинное оборудование</td></tr>
+        <tr><td class="c-f mono">А4</td><td class="c-z"></td><td class="c-p mono">2</td><td class="mono">ДП 02.000</td><td><b>Технические задания и опросные листы</b></td><td class="c-k mono">1</td><td>Параметры, исполнения, классы безопасности и категории качества</td></tr>
+        <tr><td class="c-f mono">А4</td><td class="c-z"></td><td class="c-p mono">3</td><td class="mono">ДП 03.000</td><td><b>Тендерная документация</b></td><td class="c-k mono">1</td><td>Закупки госкорпораций со своими площадками и требованиями к участникам</td></tr>
+        <tr><td class="c-f mono">А4</td><td class="c-z"></td><td class="c-p mono">4</td><td class="mono">ДП 04.000</td><td><b>Материалы и входной контроль</b></td><td class="c-k mono">1</td><td>Марки и аналоги, химсостав, механические свойства, сертификаты</td></tr>
+        <tr><td class="c-f mono">А4</td><td class="c-z"></td><td class="c-p mono">5</td><td class="mono">ДП 05.000</td><td><b>Договоры поставки</b></td><td class="c-k mono">1</td><td>Аванс и порядок оплаты, обеспечение, неустойки, сроки, гарантия, приёмка</td></tr>
+        <tr class="grp"><td colspan="7" class="gost">Стандартные изделия</td></tr>
+        <tr><td class="c-f"></td><td class="c-z"></td><td class="c-p mono">6</td><td class="mono">НП-001-15</td><td>Общие положения обеспечения безопасности АС</td><td class="c-k"></td><td>Классы безопасности</td></tr>
+        <tr><td class="c-f"></td><td class="c-z"></td><td class="c-p mono">7</td><td class="mono">НП-068-05</td><td>Трубопроводная арматура для АС</td><td class="c-k"></td><td>Категории качества</td></tr>
+        <tr><td class="c-f"></td><td class="c-z"></td><td class="c-p mono">8</td><td class="mono">223-ФЗ</td><td>Закупки отдельных видов юридических лиц</td><td class="c-k"></td><td>Тендерный отдел</td></tr>
+        <tr><td class="c-f"></td><td class="c-z"></td><td class="c-p mono">9</td><td class="mono">ГОСТ · ASTM · EN</td><td>Марки материалов и их аналоги</td><td class="c-k"></td><td>Входной контроль</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ЛИСТ 8 · ВНЕДРЕНИЕ -->
+<section class="s vn" id="vnedrenie" data-sheet="8" data-name="Внедрение" aria-labelledby="h-vn">
+  <header class="sh">
+    <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">7</span></div>
+    <h2 id="h-vn" class="h2 gost">От опроса до работающего сотрудника.</h2>
+  </header>
+
+  <ol class="chain">
+    <li>
+      <div class="ch-dim gost" aria-hidden="true"><i></i><span>Этап 1</span></div>
+      <h3 class="ch-h">Опрос</h3>
+      <p>Какие сценарии нужны, какие площадки и каталоги, графы таблиц, красные флаги, формат отчётов.</p>
+    </li>
+    <li>
+      <div class="ch-dim gost" aria-hidden="true"><i></i><span>Этап 2</span></div>
+      <h3 class="ch-h">Пилот на ваших документах</h3>
+      <p>Сравниваем результат системы с работой ваших специалистов и показываем точность по каждой проверке.</p>
+    </li>
+    <li>
+      <div class="ch-dim gost" aria-hidden="true"><i></i><span>Этап 3</span></div>
+      <h3 class="ch-h">Установка в офисе</h3>
+      <p>Сервер в вашей сети, доступ сотрудников через браузер, выгрузка в Excel.</p>
+    </li>
+    <li>
+      <div class="ch-dim gost" aria-hidden="true"><i></i><span>Этап 4</span></div>
+      <h3 class="ch-h">Сопровождение</h3>
+      <p>Площадки и шаблоны документов меняются — обновления на нас. Новые сценарии и проверки по запросу.</p>
+    </li>
+  </ol>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ЛИСТ 9 · ПИЛОТ -->
+<section class="s pilot" id="pilot" data-sheet="9" data-name="Заявка" aria-labelledby="h-pilot">
+  <div class="pl-grid">
+    <div class="pl-copy">
+      <header class="sh">
+        <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">8</span></div>
+        <h2 id="h-pilot" class="h2 gost">Проверим на ваших документах.</h2>
+      </header>
+      <p class="p">Пришлите 10–20 закупок, опросных листов или комплектов «ТЗ + предложение», которые ваши специалисты уже разобрали. Мы прогоним их через «Допуск» и покажем, где система совпала с вашими людьми, а где нет.</p>
+      <div class="pl-big">
+        <span class="gost n">10–20</span>
+        <span class="gost">документов достаточно, чтобы увидеть точность по каждой проверке</span>
+      </div>
+    </div>
+
+    <form class="frm" id="frm" novalidate aria-labelledby="frm-h">
+      <div class="frm-h gost"><span id="frm-h">Заявка на пилот</span><span class="mono">Ф. 01</span></div>
+      <label for="f-co"><span class="gost">Компания</span><input id="f-co" name="company" type="text" autocomplete="organization"></label>
+      <label for="f-ct"><span class="gost">Контакт — имя, телефон или почта</span><input id="f-ct" name="contact" type="text" autocomplete="name"></label>
+      <label for="f-task"><span class="gost">Что хотим автоматизировать</span><textarea id="f-task" name="task" rows="3"></textarea></label>
+      <label for="f-vol"><span class="gost">Сколько документов в месяц</span><input id="f-vol" name="volume" type="text" inputmode="numeric"></label>
+      <button type="submit" class="btn">Собрать письмо</button>
+      <div class="alt" id="alt" role="status" aria-live="polite" hidden>
+        <b class="gost">Письмо собрано.</b> Если почтовая программа не открылась, отправьте через веб-почту или скопируйте текст:
+        <div class="alt-r">
+          <a id="m-ya" href="https://mail.yandex.ru/compose" target="_blank" rel="noopener">Яндекс Почта</a>
+          <a id="m-gm" href="https://mail.google.com/mail/?view=cm" target="_blank" rel="noopener">Gmail</a>
+          <button type="button" id="m-cp">Скопировать текст</button>
+        </div>
+      </div>
+      <p class="frm-n">Кнопка откроет вашу почту с готовым письмом на <a href="mailto:aidopusk@gmail.com">aidopusk@gmail.com</a>. Адрес можно скопировать: aidopusk@gmail.com</p>
+    </form>
+  </div>
+</section>
+
+<div class="rule" aria-hidden="true"></div>
+
+<!-- ЛИСТ 10 · ПРИМЕЧАНИЯ -->
+<section class="s faq" id="primechaniya" data-sheet="10" data-name="Примечания" aria-labelledby="h-faq">
+  <header class="sh">
+    <div class="pos"><span class="lead" aria-hidden="true"></span><span class="num">9</span></div>
+    <h2 id="h-faq" class="h2 gost">Примечания</h2>
+  </header>
+  <div class="qa">
+    <details><summary class="gost">Нужен ли системе интернет?</summary><p>Только для скачивания закупок с площадок. Без него система продолжает работать с внутренними документами.</p></details>
+    <details><summary class="gost">Что, если площадка просит капчу или вход?</summary><p>Система не обходит защиту. Она пишет сотруднику, и он проходит проверку сам.</p></details>
+    <details><summary class="gost">Где работают модели?</summary><p>На сервере в вашем офисе. Это языковые модели с открытыми весами: без внешнего API, подписки и облачного ключа.</p></details>
+    <details><summary class="gost">Как убедиться, что значение верное?</summary><p>У каждого значения есть дословная цитата и номер страницы. Без цитаты значение не принимается и уходит на ручную проверку. «Не найдено» никогда не превращается в ноль.</p></details>
+    <details><summary class="gost">Кто обновляет систему?</summary><p>Мы — по договору и только с вашего разрешения. Площадки и шаблоны документов меняются, обновления на нас. Модель заменяется настройкой, без переделки системы.</p></details>
+    <details><summary class="gost">Что нужно для пилота?</summary><p>10–20 уже разобранных вашими специалистами закупок, опросных листов или комплектов «ТЗ + предложение».</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer class="tb" aria-label="Основная надпись">
+  <div class="tb-side">
+    <p class="gost">Все данные в примерах на этом листе условные.</p>
+    <p><a href="#top" class="gost">Наверх, к общему виду</a></p>
+  </div>
+  <div class="tb-g gost">
+    <i class="lp" style="grid-area:1/1/2/3"></i><i class="lp" style="grid-area:1/3/2/4"></i><i class="lp" style="grid-area:1/4/2/5"></i><i class="lp" style="grid-area:1/5/2/6"></i>
+    <i class="lp" style="grid-area:2/1/3/3"></i><i class="lp" style="grid-area:2/3/3/4"></i><i class="lp" style="grid-area:2/4/3/5"></i><i class="lp" style="grid-area:2/5/3/6"></i>
+    <span class="lp" style="grid-area:3/1/4/2">Изм.</span><span class="lp" style="grid-area:3/2/4/3">Лист</span><span class="lp" style="grid-area:3/3/4/4">№ докум.</span><span class="lp" style="grid-area:3/4/4/5">Подп.</span><span class="lp" style="grid-area:3/5/4/6">Дата</span>
+    <span class="lp" style="grid-area:4/1/5/3">Разраб.</span><span class="lp" style="grid-area:4/3/5/4">«Допуск»</span><i class="lp" style="grid-area:4/4/5/5"></i><span class="lp" style="grid-area:4/5/5/6">12.26</span>
+    <span class="lp" style="grid-area:5/1/6/3">Пров.</span><span class="lp" style="grid-area:5/3/6/4">Инженер</span><i class="lp" style="grid-area:5/4/6/5"></i><i class="lp" style="grid-area:5/5/6/6"></i>
+    <span class="lp" style="grid-area:6/1/7/3">Т.контр.</span><span class="lp" style="grid-area:6/3/7/4">Цитата</span><i class="lp" style="grid-area:6/4/7/5"></i><i class="lp" style="grid-area:6/5/7/6"></i>
+    <span class="lp" style="grid-area:7/1/8/3">Н.контр.</span><span class="lp" style="grid-area:7/3/8/4">ГОСТ</span><i class="lp" style="grid-area:7/4/8/5"></i><i class="lp" style="grid-area:7/5/8/6"></i>
+    <span class="lp" style="grid-area:8/1/9/3">Утв.</span><span class="lp" style="grid-area:8/3/9/4">Заказчик</span><i class="lp" style="grid-area:8/4/9/5"></i><i class="lp" style="grid-area:8/5/9/6"></i>
+    <b class="code" style="grid-area:1/6/4/10">ДП 00.000 ВО</b>
+    <span class="name" style="grid-area:4/6/9/7">Допуск. Инженерный интеллект для технической и закупочной документации<small>Чертёж общего вида</small></span>
+    <span class="hd k1" style="grid-area:4/7/5/8">Лит.</span><span class="hd k2" style="grid-area:4/8/5/9">Масса</span><span class="hd k3" style="grid-area:4/9/5/10">Масштаб</span>
+    <b class="lit" style="grid-area:5/7/7/8">А</b><span class="v v2" style="grid-area:5/8/7/9">—</span><span class="v v3" style="grid-area:5/9/7/10">1:1</span>
+    <span class="ls1" style="grid-area:7/7/8/9">Лист 1</span><span class="ls2" style="grid-area:7/9/8/10">Листов 1</span>
+    <span class="org" style="grid-area:8/7/9/10"><a href="mailto:aidopusk@gmail.com">aidopusk@gmail.com</a></span>
+  </div>
+</footer>
+
+</div>
+</div>
+
+<div class="hud mono" id="hud" aria-hidden="true"><span id="hud-s">Лист 1 · Общий вид</span><span id="hud-c">X 0,0 · Y 0,0 мм</span></div>
+<div class="cross" id="cross" aria-hidden="true"><i class="cx"></i><i class="cy"></i></div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/DrawSVGPlugin.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
