@@ -1,0 +1,85 @@
+/* Допуск · страницы услуг */
+.us-top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,72px);align-items:end}
+.us-side{display:grid;gap:22px}
+.fig{margin:clamp(36px,5vw,72px) 0 0;border-top:2.4px solid var(--ink);padding-top:24px}
+.us-row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px clamp(24px,4vw,72px);padding:clamp(32px,4vw,56px) 0;border-top:.8px solid var(--ink)}
+.us-row:first-of-type{margin-top:clamp(40px,6vw,80px);border-top-width:2.4px}
+.us-row h2{margin:0;font:italic 700 clamp(28px,2.8vw,42px)/1.05 var(--nar);text-wrap:balance}
+.us-c>:first-child{margin-top:0}
+.us-c>:last-child{margin-bottom:0}
+.us-c p,.us-c li{font-size:17px;line-height:1.65;max-width:66ch}
+.us-c p{margin:0 0 14px}
+.us-c ul,.us-c ol{margin:0 0 14px;padding-left:22px}
+.us-c li{margin-bottom:8px}
+.us-c .qa{grid-template-columns:minmax(0,1fr)}
+.us-more{display:flex;flex-wrap:wrap;gap:10px 28px;font:italic 19px/1.3 var(--nar)}
+.us-end{margin-top:clamp(24px,4vw,48px)}
+.nav a[aria-current]::after{transform:none}
+
+/* Тендеры: ночь на размерной линии */
+.night{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1.6px solid var(--ink)}
+.night li{position:relative;padding:26px 16px 8px 0;font-size:16px;line-height:1.35}
+.night li::before{content:"";position:absolute;left:0;top:-9px;height:18px;border-left:1.6px solid var(--ink)}
+.night b{display:block;font:italic 700 clamp(28px,2.8vw,42px)/1 var(--nar);margin-bottom:8px}
+.night li:last-child b{color:var(--red)}
+/* Подбор: требование — размерная линия — исполнение */
+.match{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.match li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(40px,2fr) minmax(0,4fr) minmax(0,2fr);gap:18px;align-items:center;padding:13px 0;border-bottom:.8px solid var(--ink)}
+.match b{font:italic 700 clamp(20px,2vw,29px)/1.1 var(--nar)}
+.match .k{color:var(--ink3);font:italic 17px/1.2 var(--nar)}
+.match .src{text-align:right}
+.match i{position:relative;border-top:1px solid var(--ink)}
+.match i::after{content:"";position:absolute;right:0;top:-4px;width:15px;height:7px;background:var(--ink);clip-path:polygon(0 0,100% 50%,0 100%)}
+.match .hd{padding:0 0 8px;border-bottom-width:1.6px}
+.match .hd i{border:0}.match .hd i::after{display:none}
+/* Сравнение: два документа рядом */
+.docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,64px)}
+.d2{border:1.6px solid var(--ink);padding:clamp(18px,2.4vw,32px)}
+.d2 header{display:flex;justify-content:space-between;gap:10px;font:italic 700 18px/1.2 var(--nar);border-bottom:1.6px solid var(--ink);padding-bottom:8px;margin-bottom:12px}
+.d2 p{margin:0;padding:9px 0;font-size:16px;line-height:1.45;display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px}
+.d2 .no{display:grid;place-items:center;width:26px;height:26px;border:1.2px solid currentColor;border-radius:50%;font:italic 700 15px/1 var(--nar)}
+.d2 .x{color:var(--red)}.d2 .w{color:var(--amber)}.d2 .g{color:var(--green)}
+.verd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:24px;border:1.6px solid var(--ink)}
+.verd div{padding:12px 14px;font-size:15px;line-height:1.35}
+.verd div+div{border-left:.8px solid var(--ink)}
+.verd b{display:block;font:italic 700 19px/1.2 var(--nar)}
+/* Входной контроль: поля допусков */
+.tol{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.tol li{display:grid;grid-template-columns:52px 130px minmax(0,1fr) 72px 130px;gap:16px;align-items:center;padding:11px 0;border-bottom:.8px solid var(--ink)}
+.tol .e{font:italic 700 26px/1 var(--nar)}
+.tol .mono{font-size:14px}
+.tol .f{position:relative;height:26px;border-bottom:1px solid var(--ink)}
+.tol .z{position:absolute;left:20%;width:60%;top:4px;bottom:0;border:1px solid var(--ink);border-bottom:0;background:repeating-linear-gradient(45deg,var(--hatch) 0 2px,transparent 2px 7px)}
+.tol .v{position:absolute;top:-3px;bottom:-5px;width:3px;margin-left:-1.5px;background:var(--green)}
+.tol .out .v{background:var(--red)}
+.tol .r{text-align:right}
+/* Под ключ: кто что делает */
+.scope{counter-reset:s}
+.sc,.sc-h{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,4fr);gap:clamp(18px,3vw,48px);align-items:baseline}
+.sc-h{font:italic 700 20px/1.2 var(--nar);padding-bottom:8px;border-bottom:1.6px solid var(--ink)}
+.sc{padding:20px 0;border-bottom:.8px solid var(--ink)}
+.sc b{font:italic 700 clamp(28px,3.2vw,48px)/1 var(--nar)}
+.sc p{margin:0;font-size:17px;line-height:1.5}
+.sc p:last-child{font-weight:700}
+/* Шаблон */
+.tpl td,.tpl th{font-size:14.5px}
+@media (max-width:960px){
+  .us-top,.us-row{grid-template-columns:minmax(0,1fr)}
+  .night{grid-template-columns:repeat(3,minmax(0,1fr));border-top:0}
+  .night li{border-top:1.6px solid var(--ink)}
+  .verd{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .verd div:nth-child(3){border-left:0}.verd div:nth-child(n+3){border-top:.8px solid var(--ink)}
+}
+@media (max-width:640px){
+  .pz-h1{font-size:clamp(33px,10vw,40px)}
+  .night{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .docs,.sc{grid-template-columns:minmax(0,1fr)}
+  .sc{gap:10px}.sc-h{display:none}
+  .sc p::before{content:attr(data-w) ": ";font-family:var(--nar);font-style:italic;color:var(--ink3)}
+  .match .hd{display:none}
+  .match li{grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr);gap:4px 10px}
+  .match .k{grid-column:1/3}.match .src{grid-column:3;grid-row:1}
+  .tol li{grid-template-columns:36px minmax(0,1fr) auto;gap:6px 10px}
+  .tol .f{grid-column:1/-1;grid-row:2}
+  .tol .lim{display:none}
+}

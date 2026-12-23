@@ -163,7 +163,23 @@ svg [stroke="#777"]{stroke:var(--mute)}
 .apply>div+div{border-left:.8px solid var(--ink)}
 .apply-h{font-weight:700}
 
-/* ── Лист 3 · Принцип ─────────────────────────────── */
+/* ── Лист 3 · Исполнение ─────────────────────────────── */
+.isp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2.4px solid var(--ink)}
+.isp-g{margin:0;border:0;padding:20px clamp(12px,1.6vw,26px) 24px;display:flex;flex-direction:column}
+.isp-g+.isp-g{border-left:.8px solid var(--ink)}
+.isp-code{display:block;font-weight:700;font-size:clamp(48px,6.4vw,104px);line-height:1;min-height:1.04em;white-space:nowrap}
+.isp-code.m{font-size:clamp(34px,4vw,62px);line-height:1.67}
+.isp-code.l{font-size:clamp(24px,2.6vw,40px);line-height:2.6}
+.isp-h{font-weight:700;font-size:23px;line-height:1.2;border-top:1.6px solid var(--ink);padding-top:10px}
+.isp-s{font-size:15px;color:var(--ink3);margin-bottom:12px}
+.isp-g label{display:flex;align-items:center;gap:11px;min-height:44px;border-top:.8px solid var(--line2);font-size:16px;line-height:1.25;cursor:pointer}
+.isp-g input{appearance:none;-webkit-appearance:none;flex:none;width:20px;height:20px;margin:0;border:1.6px solid var(--ink);background:transparent;cursor:pointer}
+.isp-g input:checked{background:linear-gradient(45deg,transparent 45%,var(--on) 45% 55%,transparent 55%),linear-gradient(-45deg,transparent 45%,var(--on) 45% 55%,transparent 55%),var(--ink)}
+.isp-g label:hover{color:var(--red)}
+.isp-f{display:flex;justify-content:space-between;align-items:center;gap:18px 32px;border-top:2.4px solid var(--ink);padding-top:20px}
+.isp-r{margin:0;font-weight:700;font-size:clamp(24px,2.8vw,42px);line-height:1.15;overflow-wrap:anywhere}
+
+/* ── Лист 4 · Принцип ─────────────────────────────── */
 .pr-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,104px)}
 .steps{list-style:none;margin:0;padding:0;border-bottom:.8px solid var(--ink)}
 .step{min-height:56vh;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:40px 0;border-top:.8px solid var(--ink);transition:color .5s ease}
@@ -374,6 +390,9 @@ svg [stroke="#777"]{stroke:var(--mute)}
   .js .step{color:var(--ink)}
   .uz{border-top:0}
   .hero-head{display:none}
+  .isp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .isp-g:nth-child(3){border-left:0}
+  .isp-g:nth-child(n+3){border-top:1.6px solid var(--ink)}
   .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
   .figs div:last-child{border-bottom:0}
   .uz-tabs{flex-direction:row;overflow-x:auto;gap:0;border-top:2.4px solid var(--ink);border-bottom:.8px solid var(--ink);scroll-snap-type:x mandatory}
@@ -413,6 +432,11 @@ svg [stroke="#777"]{stroke:var(--mute)}
   .hero-fig .t-l{font-size:24px}
   .hero-fig{margin-inline:-6px}
   .btns{flex-direction:column}
+  .isp-grid{grid-template-columns:minmax(0,1fr)}
+  .isp-g{padding-inline:0}
+  .isp-g+.isp-g{border-left:0;border-top:1.6px solid var(--ink)}
+  .isp-code,.isp-code.m,.isp-code.l{font-size:44px;line-height:1.1}
+  .isp-f{flex-direction:column;align-items:stretch}
   .dim .dv{font-size:16px}
   .doc-card{position:relative;right:auto;top:auto;bottom:auto;width:auto;margin-top:22px}
   .pr-fig{padding-bottom:0}

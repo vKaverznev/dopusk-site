@@ -378,6 +378,32 @@
   }
 
   /* ── Заявка ─────────────────────────────── */
+/* ── Обозначение исполнения ─────────────────────────────── */
+  {
+    const box = $('#isp'), res = $('#isp-r'), task = $('#f-task');
+    let auto = '';
+    const groups = $$('.isp-g', box).map((g) => ({ g, code: $('.isp-code', g), ins: $$('input', g) }));
+    const picked = (x) => x.ins.filter((i) => i.checked);
+    const draw = () => {
+      const parts = groups.map((x, n) => {
+        const t = picked(x).map((i) => i.value).join(n === 2 ? '+' : '') || '—';
+        x.code.textContent = t;
+        x.code.classList.toggle('m', t.length > 2 && t.length <= 5);
+        x.code.classList.toggle('l', t.length > 5);
+        return t;
+      });
+      res.textContent = 'ДП — ' + parts.join(' . ');
+    };
+    box.addEventListener('change', draw);
+    $('#isp-b').addEventListener('click', () => {
+      if (task.value.trim() && task.value !== auto) return;
+      auto = res.textContent + '\n' + groups.filter((x) => picked(x).length)
+        .map((x) => x.g.dataset.name + ': ' + picked(x).map((i) => i.nextElementSibling.textContent).join(', ')).join('\n');
+      task.value = auto;
+    });
+    draw();
+  }
+
   const form = $('#frm'), alt = $('#alt');
   const TO = 'info@dopusk.space', SUBJ = 'Допуск: заявка на пилот';
   const val = (id) => ($('#' + id).value || '').trim();
